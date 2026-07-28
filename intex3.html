@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anagha M | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#081b29;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:700px;
+height:700px;
+background:#00f7ff22;
+border-radius:50%;
+filter:blur(120px);
+top:-200px;
+left:-150px;
+animation:move1 10s infinite alternate;
+z-index:-1;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:600px;
+height:600px;
+background:#ff00ff22;
+border-radius:50%;
+filter:blur(120px);
+bottom:-200px;
+right:-100px;
+animation:move2 12s infinite alternate;
+z-index:-1;
+}
+
+@keyframes move1{
+to{
+transform:translate(120px,120px);
+}
+}
+
+@keyframes move2{
+to{
+transform:translate(-120px,-100px);
+}
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.05);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+section{
+min-height:100vh;
+padding:110px 8%;
+display:flex;
+align-items:center;
+}
+
+.home{
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.home-text{
+max-width:600px;
+}
+
+.home h3{
+font-size:22px;
+font-weight:400;
+}
+
+.home h1{
+font-size:60px;
+margin:10px 0;
+}
+
+.home h2{
+color:#00e5ff;
+margin-bottom:20px;
+}
+
+.home p{
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+background:#00e5ff;
+color:#081b29;
+border-radius:40px;
+text-decoration:none;
+font-weight:700;
+transition:.3s;
+box-shadow:0 0 20px #00e5ff;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.image{
+width:350px;
+height:350px;
+background:linear-gradient(135deg,#00e5ff,#6a00ff);
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:140px;
+box-shadow:0 0 40px #00e5ff;
+}
+
+.card{
+background:rgba(255,255,255,.07);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+width:100%;
+}
+
+.title{
+font-size:40px;
+color:#00e5ff;
+margin-bottom:25px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#112e42;
+padding:20px;
+text-align:center;
+border-radius:15px;
+transition:.4s;
+font-weight:600;
+}
+
+.skill:hover{
+background:#00e5ff;
+color:#081b29;
+transform:translateY(-10px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:#112e42;
+padding:25px;
+border-radius:15px;
+transition:.4s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00e5ff66;
+}
+
+.project h3{
+margin-bottom:10px;
+color:#00e5ff;
+}
+
+.contact{
+text-align:center;
+display:block;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin:12px 0;
+background:#112e42;
+border:none;
+color:white;
+border-radius:10px;
+}
+
+.contact button{
+padding:15px 40px;
+background:#00e5ff;
+border:none;
+border-radius:30px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#06131d;
+}
+
+@media(max-width:900px){
+
+.home{
+flex-direction:column;
+text-align:center;
+}
+
+.image{
+margin-top:40px;
+width:250px;
+height:250px;
+font-size:100px;
+}
+
+.home h1{
+font-size:45px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Anagha.</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="home" id="home">
+
+<div class="home-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Anagha M</h1>
+
+<h2>BCA Student</h2>
+
+<p>
+I'm a passionate Bachelor of Computer Applications (BCA) student with an interest in web development, programming, and creating innovative digital solutions. I enjoy learning new technologies and building creative projects that solve real-world problems.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</div>
+
+<div class="image">
+👩‍💻
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="card">
+
+<h2 class="title">About Me</h2>
+
+<p style="line-height:2;">
+Hello! I'm <b>Anagha M</b>, currently pursuing a Bachelor of Computer Applications (BCA). I'm passionate about web development, programming, and technology. I enjoy creating attractive, responsive websites and continuously improving my technical skills. My goal is to become a successful software developer and contribute to innovative projects.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div style="width:100%;">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+
+<div class="skill">CSS3</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">C Programming</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">MySQL</div>
+
+<div class="skill">MS Office</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<div style="width:100%;">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Student Management System</h3>
+<p>
+A student record management application developed using programming concepts and database integration.
+</p>
+</div>
+
+<div class="project">
+<h3>Personal Portfolio</h3>
+<p>
+A responsive portfolio website built using HTML, CSS, and JavaScript.
+</p>
+</div>
+
+<div class="project">
+<h3>Calculator App</h3>
+<p>
+A simple calculator application using JavaScript with responsive UI.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<form id="form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Anagha M | BCA Student | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+document.getElementById("form").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you for contacting me!");
+
+this.reset();
+
+});
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.animate([
+{
+opacity:0,
+transform:"translateY(80px)"
+},
+{
+opacity:1,
+transform:"translateY(0)"
+}
+],{
+duration:900,
+fill:"forwards"
+});
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section").forEach(sec=>observer.observe(sec));
+
+</script>
+
+</body>
+</html>

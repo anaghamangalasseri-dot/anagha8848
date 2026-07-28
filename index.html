@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    min-height:100vh;
+    padding:100px 10%;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    color:#38bdf8;
+    margin:10px 0;
+}
+
+.hero p{
+    margin:20px 0;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.profile{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#38bdf8,#2563eb);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:120px;
+}
+
+.title{
+    font-size:40px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+    background:#334155;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+}
+
+.project img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project h3{
+    padding:15px;
+}
+
+.project p{
+    padding:0 15px 15px;
+}
+
+.contact form{
+    max-width:600px;
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    background:#38bdf8;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+@media(max-width:768px){
+.hero{
+text-align:center;
+justify-content:center;
+}
+.profile{
+margin-top:40px;
+}
+.hero h1{
+font-size:42px;
+}
+header{
+padding:20px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-text">
+<h1>Hello, I'm</h1>
+<h2>Your Name</h2>
+
+<p>
+A passionate Web Developer who loves creating modern,
+responsive, and interactive websites.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+<div class="profile">
+👨‍💻
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="title">About Me</h2>
+
+<p>
+I am a web developer with experience in creating responsive
+websites using HTML, CSS, JavaScript, and modern technologies.
+I enjoy solving problems and building beautiful user experiences.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Node.js</div>
+<div class="skill">Python</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://picsum.photos/400/300?1">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio using HTML CSS and JavaScript.</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/400/300?2">
+<h3>E-Commerce</h3>
+<p>Modern shopping website with responsive layout.</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/400/300?3">
+<h3>Dashboard</h3>
+<p>Interactive admin dashboard with charts and analytics.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="6" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Your Name | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+const form=document.getElementById("contactForm");
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your message has been received.");
+
+form.reset();
+
+});
+
+const observer=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.animate([
+{opacity:0,transform:"translateY(50px)"},
+{opacity:1,transform:"translateY(0px)"}
+],{
+duration:700,
+fill:"forwards"
+});
+}
+});
+});
+
+document.querySelectorAll("section").forEach(section=>{
+observer.observe(section);
+});
+
+</script>
+
+</body>
+</html>

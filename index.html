@@ -1,434 +1,528 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sreenanda | Portfolio</title>
-
-<!-- Google Font -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-scroll-behavior:smooth;
-}
-
-body{
-background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
-background-size:400% 400%;
-animation:bgMove 12s ease infinite;
-color:#fff;
-overflow-x:hidden;
-}
-
-@keyframes bgMove{
-0%{background-position:0% 50%;}
-50%{background-position:100% 50%;}
-100%{background-position:0% 50%;}
-}
-
-/* Floating bubbles */
-body::before,
-body::after{
-content:"";
-position:fixed;
-width:300px;
-height:300px;
-border-radius:50%;
-filter:blur(90px);
-opacity:.35;
-z-index:-1;
-}
-
-body::before{
-background:#00f5ff;
-top:-100px;
-left:-80px;
-animation:float1 8s ease-in-out infinite;
-}
-
-body::after{
-background:#ff00c8;
-bottom:-120px;
-right:-80px;
-animation:float2 9s ease-in-out infinite;
-}
-
-@keyframes float1{
-50%{transform:translateY(50px);}
-}
-
-@keyframes float2{
-50%{transform:translateY(-50px);}
-}
-
-header{
-position:fixed;
-top:0;
-width:100%;
-padding:18px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:rgba(255,255,255,.08);
-backdrop-filter:blur(15px);
-z-index:999;
-}
-
-.logo{
-font-size:28px;
-font-weight:700;
-color:#00e5ff;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin-left:30px;
-transition:.3s;
-font-weight:500;
-}
-
-nav a:hover{
-color:#00e5ff;
-}
-
-.hero{
-min-height:100vh;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:120px 20px;
-}
-
-.hero-content{
-max-width:700px;
-animation:fadeUp 1s ease;
-}
-
-.hero img{
-width:180px;
-height:180px;
-border-radius:50%;
-border:5px solid #00e5ff;
-box-shadow:0 0 35px #00e5ff;
-margin-bottom:25px;
-transition:.5s;
-}
-
-.hero img:hover{
-transform:scale(1.08) rotate(5deg);
-}
-
-.hero h1{
-font-size:52px;
-margin-bottom:10px;
-}
-
-.hero span{
-color:#00e5ff;
-}
-
-.typing{
-font-size:24px;
-font-weight:600;
-height:35px;
-margin:15px 0;
-color:#ffc107;
-}
-
-.hero p{
-font-size:18px;
-line-height:1.8;
-opacity:.9;
-}
-
-.btn{
-display:inline-block;
-margin-top:30px;
-padding:14px 35px;
-border-radius:30px;
-text-decoration:none;
-background:#00e5ff;
-color:#000;
-font-weight:700;
-transition:.4s;
-box-shadow:0 0 20px #00e5ff;
-}
-
-.btn:hover{
-transform:translateY(-5px);
-box-shadow:0 0 35px #00e5ff;
-}
-
-section{
-padding:90px 8%;
-}
-
-.title{
-text-align:center;
-font-size:40px;
-margin-bottom:50px;
-color:#00e5ff;
-}
-
-.glass{
-background:rgba(255,255,255,.08);
-border:1px solid rgba(255,255,255,.2);
-backdrop-filter:blur(12px);
-border-radius:20px;
-padding:35px;
-box-shadow:0 10px 30px rgba(0,0,0,.3);
-transition:.4s;
-}
-
-.glass:hover{
-transform:translateY(-10px);
-}
-
-.skills{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:25px;
-}
-
-.skill{
-padding:25px;
-text-align:center;
-font-size:22px;
-font-weight:600;
-background:rgba(255,255,255,.08);
-border-radius:18px;
-transition:.4s;
-}
-
-.skill:hover{
-background:#00e5ff;
-color:#000;
-transform:scale(1.06);
-}
-
-.contact p{
-font-size:20px;
-margin:15px 0;
-}
-
-footer{
-text-align:center;
-padding:30px;
-background:rgba(255,255,255,.08);
-margin-top:60px;
-}
-
-.fade{
-opacity:0;
-transform:translateY(50px);
-transition:1s;
-}
-
-.fade.show{
-opacity:1;
-transform:translateY(0);
-}
-
-@keyframes fadeUp{
-from{
-opacity:0;
-transform:translateY(50px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
-
-@media(max-width:768px){
-
-.hero h1{
-font-size:38px;
-}
-
-.typing{
-font-size:20px;
-}
-
-nav{
-display:none;
-}
+🚀 ULTIMATE MASTER PROMPT — Legendary Animated Professional GitHub Portfolio
 
-}
-</style>
+Act as a world-class Senior Frontend Engineer, Creative Developer, UI/UX Designer, Motion Designer, 3D Web Developer, Accessibility Expert, Performance Engineer, and Awwwards-winning Web Designer.
 
-</head>
-<body>
+Your mission is to create a legendary, futuristic, international competition-level personal portfolio website that can compete in major web design contests and impress recruiters, clients, and developers.
 
-<header>
-<div class="logo">SREENANDA</div>
+The final website should feel like a combination of:
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
+- Apple product experience
+- Tesla futuristic design
+- Vercel developer aesthetics
+- Stripe premium UI
+- Awwwards-winning animations
 
-<section class="hero" id="home">
+---
 
-<div class="hero-content">
+OUTPUT RULES
 
-<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+Create only:
 
-<h1>Hello, I'm <span>Sreenanda</span></h1>
+"index.html"
 
-<div class="typing"></div>
+Requirements:
 
-<p>
-A passionate <b>BCA Student</b> who loves programming, Artificial Intelligence,
-Data Science, and software development. I enjoy learning new technologies
-and building creative projects.
-</p>
+- All HTML, CSS, and JavaScript must be inside one file.
+- GitHub Pages compatible.
+- Production-ready code.
+- Clean and professional structure.
+- Well-commented sections.
+- Semantic HTML5.
+- Fully responsive.
+- Mobile-first.
+- Fast loading.
+- SEO optimized.
+- Accessibility friendly.
+- Cross-browser compatible.
 
-<a href="#contact" class="btn">Contact Me</a>
+---
 
-</div>
+PERSONAL PROFILE INTEGRATION
 
-</section>
+This is my personal portfolio.
 
-<section id="about" class="fade">
+Do NOT create fake details.
 
-<h2 class="title">About Me</h2>
+Use my real information:
 
-<div class="glass">
+Name:
+[YOUR NAME]
 
-<p style="font-size:20px;line-height:2;">
-Hello! I'm <b>Sreenanda</b>, currently pursuing a <b>Bachelor of Computer Applications (BCA)</b>.
-I am passionate about technology and continuously improving my skills in programming,
-Artificial Intelligence, Python, and Data Science. My goal is to become a successful software
-developer and AI engineer while creating innovative solutions that make people's lives easier.
-</p>
+Profile Image:
+[YOUR IMAGE]
 
-</div>
+Professional Title:
+[YOUR ROLE]
 
-</section>
+Bio:
+[YOUR ABOUT INFORMATION]
 
-<section id="skills" class="fade">
+Email:
+[YOUR EMAIL]
 
-<h2 class="title">My Skills</h2>
+Phone:
+[YOUR PHONE NUMBER]
 
-<div class="skills">
+Location:
+[YOUR LOCATION]
 
-<div class="skill">💻 C Programming</div>
+GitHub:
+[YOUR GITHUB LINK]
 
-<div class="skill">🐍 Python</div>
+LinkedIn:
+[YOUR LINKEDIN LINK]
 
-<div class="skill">📊 Data Science</div>
+Instagram:
+[YOUR INSTAGRAM LINK]
 
-<div class="skill">🤖 Artificial Intelligence</div>
+X/Twitter:
+[YOUR TWITTER LINK]
 
-</div>
+Resume:
+[YOUR RESUME]
 
-</section>
+---
 
-<section id="contact" class="fade">
+CONTACT INTEGRATION
 
-<h2 class="title">Contact Me</h2>
+Use my real contact information.
 
-<div class="glass contact">
+Include:
 
-<p>👩 <strong>Name:</strong> Sreenanda</p>
+- Click-to-call phone number
+- Click-to-email button
+- LinkedIn button
+- GitHub button
+- Instagram button
+- WhatsApp button (if provided)
 
-<p>📧 <strong>Email:</strong> sriinandasree@gamil.com</p>
+Create a professional contact form:
 
-<p>📱 <strong>Phone:</strong> 9495776410</p>
+Fields:
 
-<button class="btn" onclick="sayHello()">Say Hello 👋</button>
+- Name
+- Email
+- Subject
+- Message
 
-<p id="msg" style="margin-top:20px;font-weight:bold;color:#00e5ff;"></p>
+The form should be designed so visitors can contact me easily.
 
-</div>
+---
 
-</section>
+DESIGN SYSTEM
 
-<footer>
+Theme:
 
-© 2026 Sreenanda | Designed with ❤️ using HTML, CSS & JavaScript
+Futuristic Cyberpunk + Glassmorphism
 
-</footer>
+Colors:
 
-<script>
+Primary:
+#00E5FF
 
-// Typing Effect
+Secondary:
+#7B61FF
 
-const text="BCA Student | Python Developer | AI Enthusiast | Data Science Learner";
-let i=0;
+Accent:
+#00FF99
 
-function type(){
-if(i<text.length){
-document.querySelector(".typing").innerHTML+=text.charAt(i);
-i++;
-setTimeout(type,70);
-}
-}
-type();
+Background:
+#050505
 
+Style:
 
-// Button
+- Glass cards
+- Neon glow
+- Aurora gradients
+- Premium typography
+- Cinematic animations
+- Modern developer aesthetic
 
-function sayHello(){
-document.getElementById("msg").innerHTML=
-"✨ Thank you for visiting my portfolio! Have a wonderful day.";
-}
+---
 
+WEBSITE SECTIONS
 
-// Scroll Animation
+Create:
 
-const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add("show");
-}
-});
-});
+1. Loading Screen
 
-document.querySelectorAll(".fade").forEach(el=>{
-observer.observe(el);
-});
+Include:
 
+- Animated logo
+- Progress animation
+- Smooth transition into website
 
-// Mouse Glow
+2. Navbar
 
-document.addEventListener("mousemove",(e)=>{
+Include:
 
-let glow=document.getElementById("glow");
+- Home
+- About
+- Skills
+- Experience
+- Education
+- Projects
+- GitHub
+- Certifications
+- Achievements
+- Services
+- Blog
+- Contact
 
-if(!glow){
-glow=document.createElement("div");
-glow.id="glow";
+Features:
 
-glow.style.position="fixed";
-glow.style.width="25px";
-glow.style.height="25px";
-glow.style.borderRadius="50%";
-glow.style.background="#00e5ff";
-glow.style.pointerEvents="none";
-glow.style.filter="blur(12px)";
-glow.style.zIndex="9999";
+- Sticky glass navbar
+- Smooth scrolling
+- Active section indicator
+- Scroll progress bar
+- Mobile menu animation
 
-document.body.appendChild(glow);
-}
+3. Hero Section
 
-glow.style.left=e.clientX-12+"px";
-glow.style.top=e.clientY-12+"px";
+Include:
 
-});
+- Profile image
+- Animated glowing ring
+- Floating tech icons
+- Typewriter effect
+- Rotating job titles
+- Introduction
+- Resume button
+- Hire Me button
+- Contact button
+- GitHub button
+- LinkedIn button
 
-</script>
+Background:
 
-</body>
-</html>
+- Particles
+- Aurora effect
+- Animated grid
+- Floating objects
+- Mouse spotlight
+
+4. About Section
+
+Include:
+
+- Professional introduction
+- Career objective
+- Mission
+- Vision
+- Strengths
+- Coding philosophy
+- Animated statistics
+
+5. Skills Section
+
+Animated skill cards:
+
+Languages:
+
+- Python
+- C
+- JavaScript
+- HTML
+- CSS
+- SQL
+
+Tools:
+
+- Git
+- GitHub
+- Linux
+
+Fields:
+
+- Cybersecurity
+- Data Science
+- Data Structures
+- AI
+
+Features:
+
+- Progress animation
+- Hover effects
+- Glowing icons
+
+6. Experience Timeline
+
+Create:
+
+- Vertical timeline
+- Animated cards
+- Icons
+- Smooth reveal animations
+
+7. Education Section
+
+Create:
+
+- Timeline design
+- Modern education cards
+
+8. Projects Section
+
+Professional project showcase.
+
+Each card:
+
+- Project image
+- Description
+- Technology stack
+- GitHub link
+- Live demo link
+
+Features:
+
+- Filtering system
+- 3D tilt
+- Hover glow
+- Image zoom
+- Shine effect
+
+9. GitHub Integration
+
+Use GitHub API.
+
+Display:
+
+- Profile
+- Avatar
+- Followers
+- Following
+- Repository count
+- Stars
+- Forks
+- Latest repositories
+- Repository cards
+- Languages
+- Contribution graph (simulate if API unavailable)
+- GitHub statistics
+
+10. Certifications
+
+Animated certificate cards.
+
+11. Achievements
+
+Animated counters:
+
+- Projects
+- Commits
+- Certifications
+- Coding hours
+- Hackathons
+
+12. Services
+
+Create cards for:
+
+- Web Development
+- Python Development
+- Cybersecurity
+- AI
+- Automation
+- Data Analysis
+
+13. Blog Section
+
+Create:
+
+- Modern blog cards
+- Hover animations
+
+14. Testimonials
+
+Create:
+
+- Animated slider
+
+15. Contact Section
+
+Include:
+
+- Contact form
+- Social links
+- Email
+- Phone
+- Location
+- Map
+- WhatsApp
+
+16. Footer
+
+Include:
+
+- Quick links
+- Social icons
+- Copyright
+- Back to top button
+- Animated wave
+
+---
+
+ADVANCED ANIMATION SYSTEM
+
+Make the website feel alive.
+
+Include:
+
+- GSAP animations
+- Smooth scrolling
+- Lenis scrolling
+- Vanilla Tilt
+- Intersection Observer
+- requestAnimationFrame
+
+Animations:
+
+- Fade in
+- Slide
+- Zoom
+- Rotate
+- Parallax
+- Floating elements
+- Cursor trail
+- Custom cursor
+- Mouse tracking
+- Magnetic buttons
+- Ripple effects
+- Neon glow
+- Animated borders
+- Shimmer effects
+- Glass reflections
+- Dynamic shadows
+- Particle effects
+- Animated gradients
+- Blob movement
+- 3D card movement
+
+---
+
+JAVASCRIPT FEATURES
+
+Use modern ES6+.
+
+Include:
+
+- Theme switcher
+- Scroll spy
+- Project filtering
+- GitHub fetching
+- Typing animation
+- Counters
+- Toast messages
+- Modal windows
+- Image lightbox
+- Local storage
+- Dynamic navbar
+- Scroll progress
+
+---
+
+PERFORMANCE
+
+Maintain smooth performance.
+
+Implement:
+
+- Lazy loading
+- Optimized animations
+- Debouncing
+- Throttling
+- Minimal DOM updates
+- Pause off-screen animations
+- prefers-reduced-motion support
+
+---
+
+ACCESSIBILITY
+
+Include:
+
+- ARIA labels
+- Keyboard navigation
+- Focus states
+- Screen reader support
+- Proper headings
+- Good contrast
+
+---
+
+SEO
+
+Include:
+
+- Meta description
+- Keywords
+- Open Graph
+- Twitter cards
+- Schema.org
+- Favicon
+- Manifest
+- Theme color
+
+---
+
+GENERATION METHOD (IMPORTANT)
+
+Because this project is extremely large:
+
+DO NOT generate the whole code in one response.
+
+Generate it in multiple parts.
+
+Rules:
+
+- Never restart.
+- Never repeat previous code.
+- Continue exactly from the previous line.
+- Do not summarize.
+- Do not remove features.
+- Keep everything inside the same "index.html".
+- Maintain the same design and variables.
+
+Generate:
+
+Part 1:
+HTML structure, head, SEO, fonts, libraries, CSS variables, global CSS.
+
+Part 2:
+Navbar, loading screen, hero section, backgrounds.
+
+Part 3:
+About, skills, experience.
+
+Part 4:
+Education, achievements, services.
+
+Part 5:
+Projects and filtering.
+
+Part 6:
+GitHub API integration.
+
+Part 7:
+Certifications, blog, testimonials.
+
+Part 8:
+Contact section and footer.
+
+Part 9:
+All JavaScript animations and advanced interactions.
+
+Part 10:
+Final optimization, accessibility, SEO check, closing tags, final complete file.
+
+At the end of every part write:
+
+END OF PART X
+
+Wait for my message:
+
+next
+
+When I say next, continue immediately from where you stopped.
+
+The final result must be a complete, legendary, animated, professional portfolio website ready for GitHub Pages.

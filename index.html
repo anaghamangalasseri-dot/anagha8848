@@ -3,208 +3,264 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio</title>
+<title>Sreenanda | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,Helvetica,sans-serif;
-    scroll-behavior:smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
-    background:#0f172a;
-    color:#fff;
+background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+color:#fff;
+overflow-x:hidden;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* Floating bubbles */
+body::before,
+body::after{
+content:"";
+position:fixed;
+width:300px;
+height:300px;
+border-radius:50%;
+filter:blur(90px);
+opacity:.35;
+z-index:-1;
+}
+
+body::before{
+background:#00f5ff;
+top:-100px;
+left:-80px;
+animation:float1 8s ease-in-out infinite;
+}
+
+body::after{
+background:#ff00c8;
+bottom:-120px;
+right:-80px;
+animation:float2 9s ease-in-out infinite;
+}
+
+@keyframes float1{
+50%{transform:translateY(50px);}
+}
+
+@keyframes float2{
+50%{transform:translateY(-50px);}
 }
 
 header{
-    position:fixed;
-    width:100%;
-    background:#111827;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 10%;
-    z-index:1000;
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+z-index:999;
 }
 
 .logo{
-    font-size:28px;
-    font-weight:bold;
-    color:#38bdf8;
+font-size:28px;
+font-weight:700;
+color:#00e5ff;
 }
 
 nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:25px;
-    transition:.3s;
+color:white;
+text-decoration:none;
+margin-left:30px;
+transition:.3s;
+font-weight:500;
 }
 
 nav a:hover{
-    color:#38bdf8;
-}
-
-section{
-    min-height:100vh;
-    padding:100px 10%;
+color:#00e5ff;
 }
 
 .hero{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:120px 20px;
 }
 
-.hero-text{
-    max-width:600px;
+.hero-content{
+max-width:700px;
+animation:fadeUp 1s ease;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid #00e5ff;
+box-shadow:0 0 35px #00e5ff;
+margin-bottom:25px;
+transition:.5s;
+}
+
+.hero img:hover{
+transform:scale(1.08) rotate(5deg);
 }
 
 .hero h1{
-    font-size:55px;
+font-size:52px;
+margin-bottom:10px;
 }
 
-.hero h2{
-    color:#38bdf8;
-    margin:10px 0;
+.hero span{
+color:#00e5ff;
+}
+
+.typing{
+font-size:24px;
+font-weight:600;
+height:35px;
+margin:15px 0;
+color:#ffc107;
 }
 
 .hero p{
-    margin:20px 0;
-    line-height:1.8;
+font-size:18px;
+line-height:1.8;
+opacity:.9;
 }
 
 .btn{
-    display:inline-block;
-    padding:12px 25px;
-    background:#38bdf8;
-    color:#000;
-    text-decoration:none;
-    border-radius:30px;
-    font-weight:bold;
-    transition:.3s;
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+border-radius:30px;
+text-decoration:none;
+background:#00e5ff;
+color:#000;
+font-weight:700;
+transition:.4s;
+box-shadow:0 0 20px #00e5ff;
 }
 
 .btn:hover{
-    transform:scale(1.05);
+transform:translateY(-5px);
+box-shadow:0 0 35px #00e5ff;
 }
 
-.profile{
-    width:300px;
-    height:300px;
-    border-radius:50%;
-    background:linear-gradient(135deg,#38bdf8,#2563eb);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:120px;
+section{
+padding:90px 8%;
 }
 
 .title{
-    font-size:40px;
-    margin-bottom:40px;
-    color:#38bdf8;
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00e5ff;
 }
 
-.about p{
-    font-size:18px;
-    line-height:1.8;
+.glass{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.2);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:35px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+transition:.4s;
+}
+
+.glass:hover{
+transform:translateY(-10px);
 }
 
 .skills{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-    gap:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
 }
 
 .skill{
-    background:#1e293b;
-    padding:25px;
-    border-radius:10px;
-    text-align:center;
-    transition:.3s;
+padding:25px;
+text-align:center;
+font-size:22px;
+font-weight:600;
+background:rgba(255,255,255,.08);
+border-radius:18px;
+transition:.4s;
 }
 
 .skill:hover{
-    transform:translateY(-5px);
-    background:#334155;
+background:#00e5ff;
+color:#000;
+transform:scale(1.06);
 }
 
-.projects{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:25px;
-}
-
-.project{
-    background:#1e293b;
-    border-radius:10px;
-    overflow:hidden;
-    transition:.3s;
-}
-
-.project:hover{
-    transform:translateY(-5px);
-}
-
-.project img{
-    width:100%;
-    height:180px;
-    object-fit:cover;
-}
-
-.project h3{
-    padding:15px;
-}
-
-.project p{
-    padding:0 15px 15px;
-}
-
-.contact form{
-    max-width:600px;
-}
-
-input,textarea{
-    width:100%;
-    padding:15px;
-    margin:10px 0;
-    border:none;
-    border-radius:8px;
-}
-
-button{
-    padding:15px 30px;
-    border:none;
-    background:#38bdf8;
-    border-radius:30px;
-    cursor:pointer;
-    font-weight:bold;
+.contact p{
+font-size:20px;
+margin:15px 0;
 }
 
 footer{
-    text-align:center;
-    padding:20px;
-    background:#111827;
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,.08);
+margin-top:60px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
 }
 
 @media(max-width:768px){
-.hero{
-text-align:center;
-justify-content:center;
-}
-.profile{
-margin-top:40px;
-}
+
 .hero h1{
-font-size:42px;
+font-size:38px;
 }
-header{
-padding:20px;
+
+.typing{
+font-size:20px;
 }
+
+nav{
+display:none;
+}
+
 }
 </style>
 
@@ -212,149 +268,164 @@ padding:20px;
 <body>
 
 <header>
-<div class="logo">Portfolio</div>
+<div class="logo">SREENANDA</div>
 
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
-<section id="home" class="hero">
+<section class="hero" id="home">
 
-<div class="hero-text">
-<h1>Hello, I'm</h1>
-<h2>Your Name</h2>
+<div class="hero-content">
+
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+<h1>Hello, I'm <span>Sreenanda</span></h1>
+
+<div class="typing"></div>
 
 <p>
-A passionate Web Developer who loves creating modern,
-responsive, and interactive websites.
+A passionate <b>BCA Student</b> who loves programming, Artificial Intelligence,
+Data Science, and software development. I enjoy learning new technologies
+and building creative projects.
 </p>
 
-<a href="#projects" class="btn">View Projects</a>
+<a href="#contact" class="btn">Contact Me</a>
 
-</div>
-
-<div class="profile">
-👨‍💻
 </div>
 
 </section>
 
-<section id="about" class="about">
+<section id="about" class="fade">
 
 <h2 class="title">About Me</h2>
 
-<p>
-I am a web developer with experience in creating responsive
-websites using HTML, CSS, JavaScript, and modern technologies.
-I enjoy solving problems and building beautiful user experiences.
+<div class="glass">
+
+<p style="font-size:20px;line-height:2;">
+Hello! I'm <b>Sreenanda</b>, currently pursuing a <b>Bachelor of Computer Applications (BCA)</b>.
+I am passionate about technology and continuously improving my skills in programming,
+Artificial Intelligence, Python, and Data Science. My goal is to become a successful software
+developer and AI engineer while creating innovative solutions that make people's lives easier.
 </p>
+
+</div>
 
 </section>
 
-<section id="skills">
+<section id="skills" class="fade">
 
-<h2 class="title">Skills</h2>
+<h2 class="title">My Skills</h2>
 
 <div class="skills">
 
-<div class="skill">HTML5</div>
-<div class="skill">CSS3</div>
-<div class="skill">JavaScript</div>
-<div class="skill">React</div>
-<div class="skill">Node.js</div>
-<div class="skill">Python</div>
+<div class="skill">💻 C Programming</div>
+
+<div class="skill">🐍 Python</div>
+
+<div class="skill">📊 Data Science</div>
+
+<div class="skill">🤖 Artificial Intelligence</div>
 
 </div>
 
 </section>
 
-<section id="projects">
-
-<h2 class="title">Projects</h2>
-
-<div class="projects">
-
-<div class="project">
-<img src="https://picsum.photos/400/300?1">
-<h3>Portfolio Website</h3>
-<p>Responsive portfolio using HTML CSS and JavaScript.</p>
-</div>
-
-<div class="project">
-<img src="https://picsum.photos/400/300?2">
-<h3>E-Commerce</h3>
-<p>Modern shopping website with responsive layout.</p>
-</div>
-
-<div class="project">
-<img src="https://picsum.photos/400/300?3">
-<h3>Dashboard</h3>
-<p>Interactive admin dashboard with charts and analytics.</p>
-</div>
-
-</div>
-
-</section>
-
-<section id="contact" class="contact">
+<section id="contact" class="fade">
 
 <h2 class="title">Contact Me</h2>
 
-<form id="contactForm">
+<div class="glass contact">
 
-<input type="text" placeholder="Your Name" required>
+<p>👩 <strong>Name:</strong> Sreenanda</p>
 
-<input type="email" placeholder="Your Email" required>
+<p>📧 <strong>Email:</strong> sriinandasree@gamil.com</p>
 
-<textarea rows="6" placeholder="Your Message" required></textarea>
+<p>📱 <strong>Phone:</strong> 9495776410</p>
 
-<button type="submit">Send Message</button>
+<button class="btn" onclick="sayHello()">Say Hello 👋</button>
 
-</form>
+<p id="msg" style="margin-top:20px;font-weight:bold;color:#00e5ff;"></p>
+
+</div>
 
 </section>
 
 <footer>
 
-<p>© 2026 Your Name | All Rights Reserved</p>
+© 2026 Sreenanda | Designed with ❤️ using HTML, CSS & JavaScript
 
 </footer>
 
 <script>
 
-const form=document.getElementById("contactForm");
+// Typing Effect
 
-form.addEventListener("submit",function(e){
+const text="BCA Student | Python Developer | AI Enthusiast | Data Science Learner";
+let i=0;
 
-e.preventDefault();
+function type(){
+if(i<text.length){
+document.querySelector(".typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(type,70);
+}
+}
+type();
 
-alert("Thank you! Your message has been received.");
 
-form.reset();
+// Button
 
-});
+function sayHello(){
+document.getElementById("msg").innerHTML=
+"✨ Thank you for visiting my portfolio! Have a wonderful day.";
+}
 
-const observer=new IntersectionObserver((entries)=>{
+
+// Scroll Animation
+
+const observer=new IntersectionObserver(entries=>{
 entries.forEach(entry=>{
 if(entry.isIntersecting){
-entry.target.animate([
-{opacity:0,transform:"translateY(50px)"},
-{opacity:1,transform:"translateY(0px)"}
-],{
-duration:700,
-fill:"forwards"
-});
+entry.target.classList.add("show");
 }
 });
 });
 
-document.querySelectorAll("section").forEach(section=>{
-observer.observe(section);
+document.querySelectorAll(".fade").forEach(el=>{
+observer.observe(el);
+});
+
+
+// Mouse Glow
+
+document.addEventListener("mousemove",(e)=>{
+
+let glow=document.getElementById("glow");
+
+if(!glow){
+glow=document.createElement("div");
+glow.id="glow";
+
+glow.style.position="fixed";
+glow.style.width="25px";
+glow.style.height="25px";
+glow.style.borderRadius="50%";
+glow.style.background="#00e5ff";
+glow.style.pointerEvents="none";
+glow.style.filter="blur(12px)";
+glow.style.zIndex="9999";
+
+document.body.appendChild(glow);
+}
+
+glow.style.left=e.clientX-12+"px";
+glow.style.top=e.clientY-12+"px";
+
 });
 
 </script>
